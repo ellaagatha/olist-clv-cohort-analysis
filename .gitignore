@@ -1,0 +1,11 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.env
+
+# Large Raw & Processed Data / Local SQLite DB
+data/raw/*.csv
+data/processed/*.csv
+data/*.db
